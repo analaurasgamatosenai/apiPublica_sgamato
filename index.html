@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta de Empresa/CNPJ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Buscar empresa</h1>
+        <form id="empresaForm">
+            <div>
+                <label for="cnpj">Digite o CNPJ</label>
+                <input type="text" id="cnpjInput" placeholder="exemplo:00.000.000/1111-22">
+            </div>
+            
+            <div>
+                <label for="nome">Nome da Empresa</label>
+                <input type="text" id="nome">
+            </div>
+           
+            <div>
+                <label for="data">Data da Situação cadastral</label>
+                <input type="date" id="data">
+            </div>
+            <div>
+                <label for="cidade">Cidade</label>
+                <input type="text" id="cidade">
+            </div>
+            <div id="resultado"></div>
+            <div id="btns">
+                <button type="submit" id="btnPesquisar">Pesquisar</button>
+                <button type="submit" id="btnLimpar">Limpar</button>
+            </div>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

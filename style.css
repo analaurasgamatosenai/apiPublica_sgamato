@@ -1,0 +1,49 @@
+body{
+    background-color: rgb(177, 207, 251);
+}
+
+form div{
+    margin-bottom: 10px;
+}
+
+label{
+    display: inline-block;
+    width: 100px;
+}
+
+input[type="text"]{
+    padding: 5px;
+    width: 200px;
+}
+#btnPesquisar{
+    height: 50px;
+    width: auto;
+    border: 2px solid #020c56;
+    border-radius: 5px;
+    background-color: #020c56;
+    color: white;
+}
+#btnPesquisar:hover{
+    background-color: #91e4ef;
+    color: black;
+    border-color: #91e4ef;
+}
+#btnLimpar{
+    height: 50px;
+    width: auto;
+    border: 2px solid #020c56;
+    border-radius: 5px;
+    background-color: #020c56;
+    color: white;
+}
+#btnLimpar:hover{
+    background-color: #91e4ef;
+    color: black;
+    border-color: #91e4ef;
+}
+input{
+    border-radius: 5px;
+    background-color: #c1ecf2;
+    align-items: center;
+   width: 100px;
+} 
